@@ -16,9 +16,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Last instant to capture. 2027-01-11 05:00 UTC = end of Sunday 10 January in New York.
-  # For the 30-day extension use 2027-01-31T05:00:00+00:00
-  CAPTURE_END: "2027-01-11T05:00:00+00:00"
+  # Last instant to capture. 2027-01-31 05:00 UTC = end of Saturday 30 January in New York.
+  CAPTURE_END: "2027-01-31T05:00:00+00:00"
 
 jobs:
   capture:
